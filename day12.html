@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flexbox Tasks</title>
+
+<style>
+
+/* ---------- COMMON ---------- */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+h2 {
+    margin: 30px 20px 10px;
+}
+
+/* ---------- TASK 1: CENTERING ---------- */
+.center-container {
+    display: flex;
+    justify-content: center;   /* try flex-start, flex-end, space-between, space-around */
+    align-items: center;
+    height: 100vh;
+    background: #f4f4f4;
+}
+
+.center-box {
+    background: lightblue;
+    padding: 30px;
+    font-size: 20px;
+}
+
+/* ---------- TASK 2: NAVBAR ---------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333;
+    color: white;
+    padding: 10px 20px;
+    flex-wrap: wrap;
+}
+
+.menu {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+}
+
+.menu a:hover {
+    background: #555;
+    border-radius: 5px;
+}
+
+/* ---------- TASK 3: CARD ROW ---------- */
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px;
+}
+
+.card {
+    background: lightpink;
+    padding: 20px;
+    flex: 1 1 200px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* ---------- TASK 4: PRICING ---------- */
+.pricing {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    align-items: stretch;
+}
+
+.plan {
+    background: lightgreen;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+}
+
+/* ---------- TASK 5: SIDEBAR ---------- */
+.layout {
+    display: flex;
+    min-height: 300px;
+}
+
+.sidebar {
+    flex: 0 0 250px;
+    background: #ddd;
+    padding: 20px;
+}
+
+.main {
+    flex: 1;
+    background: #eee;
+    padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .layout {
+        flex-direction: column;
+    }
+    .sidebar {
+        flex: 1;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- TASK 1 -->
+
+<h2>Task 1: Centering Box</h2>
+<div class="center-container">
+    <div class="center-box">Centered Box</div>
+</div>
+
+<!-- TASK 2 -->
+
+<h2>Task 2: Navbar</h2>
+<div class="navbar">
+    <div class="logo">MyLogo</div>
+    <div class="menu">
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </div>
+</div>
+
+<!-- TASK 3 -->
+
+<h2>Task 3: Card Row</h2>
+<div class="card-container">
+    <div class="card">Product 1</div>
+    <div class="card">Product 2</div>
+    <div class="card">Product 3</div>
+    <div class="card">Product 4</div>
+    <div class="card">Product 5</div>
+    <div class="card">Product 6</div>
+</div>
+
+<!-- TASK 4 -->
+
+<h2>Task 4: Pricing Plans</h2>
+<div class="pricing">
+    <div class="plan">
+        <h3>Basic</h3>
+        <p>Simple plan</p>
+    </div>
+    <div class="plan">
+        <h3>Standard</h3>
+        <p>More features included in this plan to demonstrate stretching height.</p>
+    </div>
+    <div class="plan">
+        <h3>Premium</h3>
+        <p>Best plan</p>
+    </div>
+</div>
+
+<!-- TASK 5 -->
+
+<h2>Task 5: Sidebar Layout</h2>
+<div class="layout">
+    <div class="sidebar">Sidebar</div>
+    <div class="main">Main Content</div>
+</div>
+
+</body>
+</html>
